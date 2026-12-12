@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "standup-liar"
+version = "0.1.0"
+description = "Commits in, corporate out. Turns git history into standup speak and decodes it back. 100% local parody."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mudit Gauniyal" }]
+keywords = ["git", "standup", "corporate", "parody", "cli", "local-first"]
+
+[project.scripts]
+standup-liar = "standup_liar:main"
+
+[project.urls]
+Homepage = "https://github.com/muditgauniyaal/standup-liar"
+
+[tool.setuptools]
+py-modules = ["standup_liar"]
