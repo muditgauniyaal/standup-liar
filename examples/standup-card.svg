@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="330" viewBox="0 0 640 330">
+<style>.title{font:700 30px system-ui,sans-serif;fill:#fff}
+.label{font:15px system-ui,sans-serif;fill:#aaa}
+.score{font:700 72px system-ui,sans-serif;fill:#fff}
+.foot{font:13px system-ui,sans-serif;fill:#888}</style>
+<rect width="640" height="330" rx="16" fill="#141414"/>
+<text x="32" y="56" class="title">🤥 Standup-Liar</text>
+<text x="32" y="92" class="label">7 commits, translated into corporate</text>
+<text x="32" y="196" class="score">68/100</text>
+<text x="32" y="232" class="label">BS score</text>
+<rect x="32" y="252" width="520" height="14" rx="7" fill="#2a2a2a"/>
+<rect x="32" y="252" width="354" height="14" rx="7" fill="#3e9bff"/>
+<text x="32" y="306" class="foot">One soft blocker: awaiting input. Circling back at EOD.</text>
+</svg>
